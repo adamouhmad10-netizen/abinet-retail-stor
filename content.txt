@@ -1,0 +1,165 @@
+ Skip to content     Sales: (469) 209-6518      info@temimacabinets.com     Texas  Search      Temima CabinetsPremium RTA Kitchen CabinetsWhite Shaker CabinetsWhite Shaker Cabinets     Get Free Quote  	No products in the cart.
+				
+			
+				$0.00
+				
+					0
+										Cart
+				
+			
+		
+		
+		      Sales: (469) 209-6518      info@temimacabinets.com     Texas  Search      Temima CabinetsPremium RTA Kitchen CabinetsWhite Shaker CabinetsWhite Shaker Cabinets     Get Free Quote  	No products in the cart.
+				
+			
+				$0.00
+				
+					0
+										Cart
+				
+			
+		
+		
+		 Transform Your Kitchen with  Premium RTA CabinetsSave 30-50% TodayOver 50,000 satisfied customers trust our premium cabinets with soft-close hardware, solid wood construction, and lifetime warranty. Free 3D design included.       Shop Kitchen Cabinets     Free 3D Kitchen Design       Lifetime Warranty  Quality guaranteed     Free 3D Design  24hr turnaroundEaster Sale Ends Soon!Your perfect kitchen upgrade awaits 00 Days00 Hours00 Minutes00 Seconds00 Days00 Hours00 Minutes10% OFFThe Entire Store   Shop Sale Now - Save Thousands!  Why Choose Temima Cabinets?Over 50,000 satisfied customers have transformed their kitchens with our premium cabinets. Here’s why they chose us:     Wholesale Pricing  Save 40-60% compared to retail stores. Direct from manufacturer pricing.     Premium Quality  Solid wood faces, plywood boxes, soft-close hardware included.     Fast Delivery  Ships in 3-5 business days nationwide. Free shipping on orders $1,999+     Easy Assembly  Ready-to-assemble with clear instructions. Most kitchens done in 1-2 days.     CARB2 Certified  Safe, eco-friendly materials that meet California's strict standards.     Complete Packages  Everything included: doors, drawers, hardware, and installation guides.Happy Customers  50 K+Years Experience  15 +Customer Rating  4.9 Would Recommend  99 %Our Proven 3-Step ProcessFrom initial consultation to final installation, we make getting your dream kitchen simple, stress-free, and backed by our lifetime warranty. Over 50,000 satisfied customers trust our process.     Average project completion: 4-6 weeks    Step 01Free 3D Design ConsultationOur certified kitchen designers create your dream kitchen in stunning 3D. Upload photos of your current space and get a personalized design within 24 hours.     Professional 3D rendering    Unlimited revisions    24-hour turnaround    Certified designers     Step 02Premium ManufacturingYour cabinets are crafted in our state-of-the-art facilities using only premium materials. Every cabinet undergoes rigorous quality control before shipping.     Premium solid wood    CARB2 certified materials    Quality control testing    Precision manufacturing     Step 03Expert InstallationOur certified installers ensure perfect placement and finish. We handle everything from delivery to final touches, so you can enjoy your new kitchen worry-free.     Certified installers    Full-service delivery    Final quality check    Lifetime warranty Need Help Choosing? Get a Free Design ConsultationOur kitchen design experts will help you select the perfect cabinets for your space. Free consultation includes 3D renderings and material samples.   Schedule Free Consultation     Order Sample Doors  What Our Customers SayOver 50,000 successful kitchen transformations. Here’s what real customers say about their Temima experience:            “Absolutely amazing quality! We saved over $8,000 compared to local retailers and the cabinets are even better quality. Installation was straightforward and the customer service was fantastic.”Sarah JohnsonAustin, TXComplete Kitchen RemodelSaved $8,200           “Temima made our dream kitchen affordable. The white shaker cabinets are gorgeous and the soft-close hardware is so smooth. Delivery was fast and everything was perfectly packaged.” Mike ChenSan Diego, CAKitchen & IslandSaved $6,500           “I was nervous ordering cabinets online, but Temima exceeded every expectation. The quality is restaurant-grade and my contractor was impressed. Will definitely use them for our bathroom renovation!” Jennifer MartinezDenver, COOpen Concept KitchenSaved $12,300Proven Track RecordNumbers that speak for themselves Average Project Savings $ 9,000 Customer Satisfaction  99.2 %On-Time Delivery  98.8 %Quality Rating  4.95 /5Get Your Free 3D Design & Quote Transform your kitchen vision into reality with our advanced 3D design technology. Upload photos of your current kitchen and receive a stunning, personalized design within 24 hours.     Professional 3D Rendering  See exactly how your new kitchen will look before you buy. Our designers create photorealistic 3D models of your space.     24-Hour Turnaround  Fast, professional service. Submit your details today and receive your custom design tomorrow.     No Obligation Quote  Completely free consultation with accurate pricing. No hidden fees, no pressure - just honest, transparent pricing.          4.9/5 from 2,847 reviews“Temima Cabinets exceeded our expectations! The 3D design was incredibly accurate, and the installation was flawless. Saved us over $8,000 compared to other quotes.” –Sarah M., Austin TXStart Your Kitchen JourneyFill out the form below and upload photos for your personalized 3D design      Full Name    Phone number    Email    Project Address    Budget Range   Select Budget$5,000 - $10,000$10,000 - $20,000$20,000 - $30,000$30,000 - $50,000$50,000+   Timeline   Select TimelineASAP1-2 months3-6 months6+ monthsJust planning   Project Details   Upload Kitchen Photos   Upload photos of your current kitchen for accurate 3D design (optional but recommended)Click to upload or drag and dropJPG, PNG and PDF upload allowed  Get My Free 3D Design & Quote    .file-upload-container .nkb-upload-wrap {
+ border: 2px dashed #f39c12;
+ border-radius: 10px;
+ padding: 28px;
+ text-align: center;
+ cursor: pointer;
+ transition: background .2s, border-color .2s;
+ color: #f39c12;
+ font-weight: 600;
+ margin: 12px 0 18px;
+ }
+ .file-upload-container .nkb-upload-wrap.dragover {
+ background: #fdf5e6;
+ border-color: #e67e22;
+ }
+ .file-upload-container .nkb-upload-title {
+ font-size: 16px;
+ line-height: 1.2;
+ margin: 0 0 6px;
+ }
+ .file-upload-container .nkb-upload-sub {
+ display: block;
+ font-size: 12px;
+ opacity: .8;
+ }
+ .file-upload-container .nkb-upload-list {
+ margin-top: 10px;
+ font-size: 12px;
+ color: #333
+ }
+ .file-upload-container .nkb-upload-list>div {
+ margin-top: 4px
+ }
+ .file-upload-container .nkb-upload-preview {
+ display: flex;
+ gap: 6px;
+ flex-wrap: wrap;
+ margin-top: 8px
+ }
+ .file-upload-container .nkb-thumb {
+ width: 42px;
+ height: 42px;
+ border: 1px solid #eee;
+ border-radius: 6px;
+ object-fit: cover
+ }
+ #form-field-footerupload {
+ display: none !important;
+ }
+ .file-upload-container .file-upload-p {
+ margin-top: -20px;
+ color: hsl(218 20% 45%);
+ font-size: 14px;
+ }   window.addEventListener("load", () => {
+ const input = document.querySelector("#form-field-footerupload");
+ if (!input) return;
+ const form = input.closest("form");
+ if (!form) return;
+ // --- UI konstrukcija ---
+ const container = document.createElement("div");
+ container.className = "file-upload-container";
+ const p = document.createElement("p");
+ p.textContent = "Upload photos of your current kitchen for accurate 3D design (optional but recommended)";
+ p.className = "file-upload-p";
+ container.appendChild(p);
+ const ui = document.createElement("div");
+ ui.className = "nkb-upload-wrap";
+ container.appendChild(ui);
+ const title = document.createElement("div");
+ title.className = "nkb-upload-title";
+ title.textContent = "Click to upload or drag and drop";
+ ui.appendChild(title);
+ const sub = document.createElement("span");
+ sub.className = "nkb-upload-sub";
+ sub.textContent = "JPG, PNG and PDF upload allowed";
+ ui.appendChild(sub);
+ const list = document.createElement("div");
+ list.className = "nkb-upload-list";
+ list.setAttribute("aria-live", "polite");
+ ui.appendChild(list);
+ // Insert UI before submit
+ const submit = form.querySelector('button[type="submit"], input[type="submit"]') || input;
+ submit.parentNode.insertBefore(container, submit);
+ // --- Funkcionalnost ---
+ ui.addEventListener("click", () => input.click());
+ ["dragenter", "dragover"].forEach(ev =>
+ ui.addEventListener(ev, e => { e.preventDefault(); e.dataTransfer.dropEffect = "copy"; ui.classList.add("dragover"); })
+ );
+ ["dragleave", "drop"].forEach(ev =>
+ ui.addEventListener(ev, e => { e.preventDefault(); ui.classList.remove("dragover"); })
+ );
+ ui.addEventListener("drop", e => handleFiles(e.dataTransfer.files));
+ input.addEventListener("change", () => handleFiles(input.files));
+ function handleFiles(files) {
+ if (!files || !files.length) return;
+ const dt = new DataTransfer();
+ list.innerHTML = "";
+ Array.from(files).forEach(file => {
+ const row = document.createElement("div");
+ row.textContent = `${file.name} ${(file.size / 1024 / 1024).toFixed(2)} MB`;  dt.items.add(file);
+ const img = document.createElement("img");
+ img.className = "nkb-thumb";
+ img.alt = file.name;
+ img.src = URL.createObjectURL(file);
+ list.appendChild(row);
+ });
+ input.files = dt.files.length ? dt.files : (input.value = "", input.files);
+ }
+ }); Summarize your business so the visitor can learn about your offerings from any page on your website.Quick LinksWhite Shaker CabinetsTerms and ConditionsRefund and Return PolicyFAQWhite Shaker CabinetsTerms and ConditionsRefund and Return PolicyFAQGet In Touch    Hours: Mon-Fri 9:00AM - 5:00PM     info@temimacabinets.com      Phone: (469) 209-6518    Get Free Quote    {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor-child/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}   const lazyloadRunObserver = () => {
+ const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+ const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+ entries.forEach( ( entry ) => {
+ if ( entry.isIntersecting ) {
+ let lazyloadBackground = entry.target;
+ if( lazyloadBackground ) {
+ lazyloadBackground.classList.add( 'e-lazyloaded' );
+ }
+ lazyloadBackgroundObserver.unobserve( entry.target );
+ }
+ });
+ }, { rootMargin: '200px 0px 200px 0px' } );
+ lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+ lazyloadBackgroundObserver.observe( lazyloadBackground );
+ } );
+ };
+ const events = [
+ 'DOMContentLoaded',
+ 'elementor/lazyload/observe',
+ ];
+ events.forEach( ( event ) => {
+ document.addEventListener( event, lazyloadRunObserver );
+ } );   (function () {
+ var c = document.body.className;
+ c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+ document.body.className = c;
+ })();       var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.1.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_panel_promotions":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_widget_creation":true,"import-export-customization":true,"e_pro_atomic_form":true,"mega-menu":true,"e_pro_variables":true,"e_pro_interactions":true},"urls":{"assets":"https:\/\/temimacabinets.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/temimacabinets.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/temimacabinets.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"808984df86","atomicFormsSendForm":"6ae47aee81"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","woocommerce_notices_elements":[],"hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":78,"title":"Temima%20Cabinets","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before       var wc_order_attribution = {"params":{"lifetime":1.0000000000000000818030539140313095458623138256371021270751953125e-5,"session":30,"base64":false,"ajaxurl":"https://temimacabinets.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra    var wc_cart_fragments_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_4e061e331b157c65eec08f2bdb10508d","fragment_name":"wc_fragments_4e061e331b157c65eec08f2bdb10508d","request_timeout":"5000"};
+//# sourceURL=wc-cart-fragments-js-extra       wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after   var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/temimacabinets.com\/wp-admin\/admin-ajax.php","nonce":"70741da967","urls":{"assets":"https:\/\/temimacabinets.com\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/temimacabinets.com\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"woocommerce":{"menu_cart":{"cart_page_url":"https:\/\/temimacabinets.com\/cart\/","checkout_page_url":"https:\/\/temimacabinets.com\/checkout\/","fragments_nonce":"fe34993ce2"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/temimacabinets.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before     {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://temimacabinets.com/wp-includes/js/wp-emoji-release.min.js"}}   /*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://temimacabinets.com/wp-includes/js/wp-emoji-loader.min.js 

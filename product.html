@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product — Temima Cabinets</title>
+  <meta name="description" content="White Shaker kitchen cabinet — solid wood door, plywood box, soft-close hardware. Ready to assemble, ships in 3–5 business days.">
+  <link rel="icon" type="image/png" href="images/Transparent-150x150.png">
+  <link rel="preload" as="font" type="font/woff2" href="images/robotoslab-09b550e6.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="images/montserrat-4e656f04.woff2" crossorigin>
+  <link rel="stylesheet" href="styles/theme.css">
+</head>
+<body data-page="product">
+
+  <div data-component="header"></div>
+
+  <main id="main">
+    <div class="container container--wide">
+      <nav class="crumbs" aria-label="Breadcrumb" id="pdpCrumbs">
+        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="shop.html">White Shaker Cabinets</a><span class="sep">/</span>
+        <span aria-current="page" id="crumbName">Product</span>
+      </nav>
+
+      <div class="pdp" id="pdpRoot"><!-- built by product.js --></div>
+
+      <div class="pdp-sections">
+        <section aria-labelledby="detailsTitle" style="max-width:820px">
+          <h2 id="detailsTitle" style="font-size:1.6rem">Details &amp; Care</h2>
+          <div id="pdpAccordions"><!-- built by product.js --></div>
+        </section>
+
+        <section class="section" aria-labelledby="relatedTitle" style="padding-bottom:0">
+          <div class="section-head">
+            <p class="eyebrow">Complete the run</p>
+            <h2 id="relatedTitle" style="font-size:1.6rem">Pairs Well With</h2>
+          </div>
+          <div class="rail" id="relatedRail"></div>
+        </section>
+
+        <section class="section" aria-labelledby="recentTitle" id="recentSection" hidden style="padding-bottom:0">
+          <div class="section-head">
+            <p class="eyebrow">Keep browsing</p>
+            <h2 id="recentTitle" style="font-size:1.6rem">Recently Viewed</h2>
+          </div>
+          <div class="rail" id="recentRail"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- sticky mobile add-to-cart -->
+  <div class="pdp-stickybar" id="pdpStickybar">
+    <div>
+      <span class="pdp-stickybar__price" id="stickyPrice">$0</span>
+      <span class="pdp-stickybar__name" id="stickyName"></span>
+    </div>
+    <button class="btn btn--primary" id="stickyAdd">Add to Cart</button>
+  </div>
+
+  <div data-component="footer"></div>
+
+  <script src="scripts/catalog.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/product.js" defer></script>
+</body>
+</html>

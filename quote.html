@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a Free Quote &amp; 3D Kitchen Design — Temima Cabinets</title>
+  <meta name="description" content="Get a free, no-obligation quote and photorealistic 3D kitchen design within 24 hours. Upload photos of your kitchen and our certified designers do the rest.">
+  <link rel="canonical" href="https://temimacabinets.com/get-free-quote/">
+  <link rel="icon" type="image/png" href="images/Transparent-150x150.png">
+  <link rel="preload" as="font" type="font/woff2" href="images/robotoslab-09b550e6.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="images/montserrat-4e656f04.woff2" crossorigin>
+  <link rel="stylesheet" href="styles/theme.css">
+</head>
+<body data-page="quote">
+
+  <div data-component="header"></div>
+
+  <main id="main">
+    <section class="quote-hero">
+      <div class="container quote-hero__inner">
+        <p class="eyebrow eyebrow--bare" style="justify-content:center">Free · No obligation · 24-hour turnaround</p>
+        <h1 style="font-size:clamp(2rem,1.3rem+2.4vw,3.2rem)">Your Dream Kitchen, Designed Free</h1>
+        <p class="lede" style="margin-inline:auto">Five quick steps. Upload photos of your current kitchen and our certified designers will send back a photorealistic 3D design and an itemized quote within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(2.5rem,5vw,4rem)">
+      <div class="container">
+        <div class="quote-layout">
+          <div class="quote-form-card">
+            <!-- progress -->
+            <ol class="steps" id="quoteSteps" aria-label="Quote progress">
+              <li class="is-active"><span class="step"><span class="step__bar"></span><span class="step__name">1 · Project</span></span></li>
+              <li><span class="step"><span class="step__bar"></span><span class="step__name">2 · Kitchen</span></span></li>
+              <li><span class="step"><span class="step__bar"></span><span class="step__name">3 · Budget</span></span></li>
+              <li><span class="step"><span class="step__bar"></span><span class="step__name">4 · Contact</span></span></li>
+              <li><span class="step"><span class="step__bar"></span><span class="step__name">5 · Review</span></span></li>
+            </ol>
+
+            <form id="quoteForm" novalidate>
+              <!-- honeypot: bots fill it, humans never see it -->
+              <input type="text" name="company_website" id="hpField" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;overflow:hidden">
+
+              <!-- STEP 1 -->
+              <fieldset class="quote-step" data-step="1">
+                <legend class="sr-only">Step 1: Project type</legend>
+                <h2>What are we building?</h2>
+                <p>Choose the option closest to your project.</p>
+                <div class="choice-grid" role="radiogroup" aria-label="Project type">
+                  <label class="choice"><input type="radio" name="projectType" value="Full kitchen remodel" checked><strong>Full kitchen remodel</strong><span>New cabinets throughout</span></label>
+                  <label class="choice"><input type="radio" name="projectType" value="New construction"><strong>New construction</strong><span>Building from plans</span></label>
+                  <label class="choice"><input type="radio" name="projectType" value="Partial update"><strong>Partial update</strong><span>An island, a wall, a pantry</span></label>
+                  <label class="choice"><input type="radio" name="projectType" value="Other space"><strong>Other space</strong><span>Laundry, bath, office…</span></label>
+                </div>
+              </fieldset>
+
+              <!-- STEP 2 -->
+              <fieldset class="quote-step" data-step="2" hidden>
+                <legend class="sr-only">Step 2: Kitchen size and style</legend>
+                <h2>Your kitchen, roughly</h2>
+                <p>Best guesses are fine — the 3D design will nail the details.</p>
+                <div class="field">
+                  <span class="field__label">Kitchen size</span>
+                  <div class="choice-grid" role="radiogroup" aria-label="Kitchen size">
+                    <label class="choice"><input type="radio" name="size" value="Small (under 100 sq ft)"><strong>Small</strong><span>Under 100 sq ft</span></label>
+                    <label class="choice"><input type="radio" name="size" value="Medium (100–200 sq ft)" checked><strong>Medium</strong><span>100–200 sq ft</span></label>
+                    <label class="choice"><input type="radio" name="size" value="Large (200–350 sq ft)"><strong>Large</strong><span>200–350 sq ft</span></label>
+                    <label class="choice"><input type="radio" name="size" value="Extra large (350+ sq ft)"><strong>Extra large</strong><span>350+ sq ft</span></label>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="styleSel">Preferred style</label>
+                  <select class="select" id="styleSel" name="style">
+                    <option>White Shaker (our signature)</option>
+                    <option>Modern</option>
+                    <option>Transitional</option>
+                    <option>Traditional</option>
+                    <option>Not sure yet — advise me</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <span class="field__label">Photos or floor plan <span style="color:var(--ink-3);font-weight:480">(optional, recommended)</span></span>
+                  <div class="upload-zone" id="uploadZone" role="button" tabindex="0" aria-label="Upload kitchen photos or floor plan">
+                    <p style="margin:0 0 .2rem"><strong>Click to upload</strong> or drag and drop</p>
+                    <p style="margin:0;font-size:var(--fs-tiny)">JPG, PNG or PDF · up to 10 files</p>
+                    <div class="upload-zone__list" id="uploadList" aria-live="polite"></div>
+                  </div>
+                  <input type="file" id="uploadInput" accept=".jpg,.jpeg,.png,.pdf" multiple hidden>
+                </div>
+              </fieldset>
+
+              <!-- STEP 3 -->
+              <fieldset class="quote-step" data-step="3" hidden>
+                <legend class="sr-only">Step 3: Budget and timeline</legend>
+                <h2>Budget &amp; timeline</h2>
+                <p>This helps us recommend the right package — nothing is locked in.</p>
+                <div class="field">
+                  <label for="budgetSel">Budget range</label>
+                  <select class="select" id="budgetSel" name="budget" required>
+                    <option value="">Select budget</option>
+                    <option>$5,000 – $10,000</option>
+                    <option>$10,000 – $20,000</option>
+                    <option>$20,000 – $30,000</option>
+                    <option>$30,000 – $50,000</option>
+                    <option>$50,000+</option>
+                  </select>
+                  <span class="field__error" hidden>Please choose a budget range.</span>
+                </div>
+                <div class="field">
+                  <span class="field__label">Timeline</span>
+                  <div class="choice-grid" role="radiogroup" aria-label="Timeline">
+                    <label class="choice"><input type="radio" name="timeline" value="ASAP" checked><strong>ASAP</strong><span>Ready to order</span></label>
+                    <label class="choice"><input type="radio" name="timeline" value="1–2 months"><strong>1–2 months</strong><span>Planning now</span></label>
+                    <label class="choice"><input type="radio" name="timeline" value="3–6 months"><strong>3–6 months</strong><span>Comparing options</span></label>
+                    <label class="choice"><input type="radio" name="timeline" value="Just planning"><strong>Just planning</strong><span>Exploring ideas</span></label>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="detailsTxt">Anything else we should know? <span style="color:var(--ink-3);font-weight:480">(optional)</span></label>
+                  <textarea class="textarea" id="detailsTxt" name="details" placeholder="Appliance sizes, island dreams, awkward corners…"></textarea>
+                </div>
+              </fieldset>
+
+              <!-- STEP 4 -->
+              <fieldset class="quote-step" data-step="4" hidden>
+                <legend class="sr-only">Step 4: Contact details</legend>
+                <h2>Where do we send your design?</h2>
+                <p>Your designer will reach out within one business day.</p>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="qName">Full name <span class="req" aria-hidden="true">*</span></label>
+                    <input class="input" id="qName" name="name" type="text" autocomplete="name" required>
+                    <span class="field__error" hidden>Please enter your name.</span>
+                  </div>
+                  <div class="field">
+                    <label for="qPhone">Phone <span class="req" aria-hidden="true">*</span></label>
+                    <input class="input" id="qPhone" name="phone" type="tel" autocomplete="tel" required>
+                    <span class="field__error" hidden>Please enter a valid phone number.</span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="qEmail">Email <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="qEmail" name="email" type="email" autocomplete="email" required>
+                  <span class="field__error" hidden>Please enter a valid email address.</span>
+                </div>
+                <div class="field">
+                  <label for="qAddress">Project ZIP or address <span style="color:var(--ink-3);font-weight:480">(for delivery estimate)</span></label>
+                  <input class="input" id="qAddress" name="address" type="text" autocomplete="postal-code">
+                </div>
+              </fieldset>
+
+              <!-- STEP 5 -->
+              <fieldset class="quote-step" data-step="5" hidden>
+                <legend class="sr-only">Step 5: Review and submit</legend>
+                <h2>One last look</h2>
+                <p>Make sure everything’s right — then send it to our design team.</p>
+                <dl class="review-block" id="reviewBlock" style="margin-left:0"></dl>
+                <label class="check" style="margin-bottom:.5rem">
+                  <input type="checkbox" id="consentChk" required>
+                  <span>It’s OK to contact me about my project. No spam, ever.</span>
+                </label>
+                <span class="field__error" id="consentError" hidden>Please confirm we may contact you.</span>
+              </fieldset>
+
+              <!-- SUCCESS -->
+              <div class="quote-success" id="quoteSuccess" hidden>
+                <div class="quote-success__icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg></div>
+                <h2>You’re on the schedule!</h2>
+                <p class="lede" style="margin-inline:auto">Thanks — your project brief is with our design team. Expect your 3D design and itemized quote within <strong>24 hours</strong> at the email you provided.</p>
+                <p style="color:var(--ink-2);font-size:var(--fs-small)">Can’t wait? Call us at <a href="tel:+14692096518" style="color:var(--brass-deep);font-weight:650">(469) 209-6518</a>.</p>
+                <a class="btn btn--primary btn--lg" href="shop.html" style="margin-top:1rem">Browse Cabinets Meanwhile</a>
+              </div>
+
+              <div class="quote-nav" id="quoteNav">
+                <button class="btn btn--outline" type="button" id="backBtn" disabled>Back</button>
+                <button class="btn btn--primary" type="button" id="nextBtn">Continue</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- reassurance rail -->
+          <aside class="quote-aside" aria-label="What you get">
+            <div class="aside-card">
+              <h3>What you’ll receive</h3>
+              <ul>
+                <li>✦ <span>Photorealistic 3D rendering of your kitchen</span></li>
+                <li>✦ <span>Itemized quote — every cabinet priced</span></li>
+                <li>✦ <span>Designer recommendations &amp; alternatives</span></li>
+                <li>✦ <span>Unlimited free revisions</span></li>
+              </ul>
+            </div>
+            <div class="aside-card aside-card--dark">
+              <h3>Why homeowners trust us</h3>
+              <ul>
+                <li>★ <span>4.9/5 from 2,847 reviews</span></li>
+                <li>★ <span>Average project savings: $9,000</span></li>
+                <li>★ <span>50,000+ kitchens delivered</span></li>
+                <li>★ <span>Lifetime warranty</span></li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h3>Prefer to talk?</h3>
+              <ul>
+                <li><span>Mon–Fri, 9:00AM – 5:00PM CT</span></li>
+                <li><a class="text-link" href="tel:+14692096518">(469) 209-6518</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="footer"></div>
+
+  <script src="scripts/catalog.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/quote.js" defer></script>
+</body>
+</html>
